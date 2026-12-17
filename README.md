@@ -56,6 +56,8 @@ v4 update: TransformerBridge preserves raw HuggingFace weights by default; [migr
 </td><td align="right">37</td><td align="right">1,120</td><td>2023-10-20</td><td><a href="https://github.com/ndif-team/nnsight/commit/260c555bf2e3bd3395eed4df0435f35e253b2d3d">2026-09-09</a></td></tr>
 <tr><td colspan="5">
 
+[NNceptor](https://nnsight.net/blog/2026/12/15/nnceptor-white-box-serving-on-vllm/) lets you run different probes and steering interventions for each request in a vLLM batch. Forward passes only. <!-- pi/GPT-6.3 Astra -->
+
 wassname's comment: "aim to keep it as simple as baukit eventually, and support remote mechinterp. HuggingFace compatible". <details><summary>more</summary>
 
 David Bau: ["To customize a model, instead of running it as a function, you run it as a "with" context. Inside "with" you can write regular pytorch to modify the computation."](https://twitter.com/davidbau/status/1785991660197015827).
