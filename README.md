@@ -263,16 +263,6 @@ Automated directional weight ablation (abliteration) for refusal/slop/sycophancy
 </td></tr>
 <tr><td>
 
-**[OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS)**
-
-</td><td align="right">22</td><td align="right">10,868</td><td>2026-03-03</td><td><a href="https://github.com/elder-plinius/OBLITERATUS/commit/468782acea1022e21c3fa1a341b80ef014e618fc">2026-12-13</a></td></tr>
-<tr><td colspan="5">
-
-Refusal-direction localization, abliteration, reversible steering and SafeTensors/GGUF editing; weight projection can silently degrade capabilities without separate verification.
-
-</td></tr>
-<tr><td>
-
 **[PyReFT](https://github.com/stanfordnlp/pyreft)**
 
 </td><td align="right">10</td><td align="right">1,590</td><td>2024-02-17</td><td><a href="https://github.com/stanfordnlp/pyreft/commit/dafd0995a366d7b47160a337dcc388eda7431821">2025-02-06</a></td></tr>
