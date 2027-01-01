@@ -559,6 +559,36 @@ Google DeepMind / Penn AI-text detector built on an SAE concept bottleneck so de
 Google PAIR multi-paper repo including [Patchscopes](https://arxiv.org/abs/2401.06102) (decode hidden states into text via patching) plus pretraining TDA and BERT geometry. †Repo-wide metrics across multiple projects.
 
 </td></tr>
+<tr><td>
+
+**[unspoken-concepts](https://github.com/wassname/unspoken-concepts)**
+
+</td><td align="right">1</td><td align="right">5</td><td>2026-09-04</td><td><a href="https://github.com/wassname/unspoken-concepts/commit/12cd6b42726f1bc9b95396c9a2a38cc905768ce9">2026-12-22</a></td></tr>
+<tr><td colspan="5">
+
+Challenge: find the concepts a model uses between input and output but never says, using translation between two non-English languages to separate them.
+
+</td></tr>
+<tr><td>
+
+**[self-lens](https://github.com/wassname/self-lens)**
+
+</td><td align="right">1</td><td align="right">1</td><td>2026-12-21</td><td><a href="https://github.com/wassname/self-lens/commit/ff561aa7ef724a77294be14381eef6f623548722">2026-12-23</a></td></tr>
+<tr><td colspan="5">
+
+Jacobian lens over 64 to 128 tokens ahead rather than the next token, to find directions with lasting effects in Qwen3.6-27B. [Interactive map](https://wassname.github.io/self-lens/), [weights](https://huggingface.co/wassname/self-lens-qwen3.6-27b).
+
+</td></tr>
+<tr><td>
+
+**[gaberil](https://github.com/wassname/gaberil)**
+
+</td><td align="right">1</td><td align="right">1</td><td>2026-12-10</td><td><a href="https://github.com/wassname/gaberil/commit/e937912aa3dca28fb3bda99ec1a02db89b5104a5">2026-12-10</a></td></tr>
+<tr><td colspan="5">
+
+Uses activation lenses to translate a private language invented by a model. Lenses on the model that wrote it recover most answers from a shortlist; outside models get only the gist.
+
+</td></tr>
 </table>
 
 ## Natural-language interpretation
@@ -1073,6 +1103,16 @@ Representation disentanglement/interchange tests; paper benchmark.
 <tr><td colspan="5">
 
 Systems performance and coverage benchmark comparing vLLM interpretability backends (`nnsight`, `vLLM-Lens`, `interp-engine`, `TransformerLens` vLLM bridge, `vLLM-Hook`); tests throughput/fidelity, not scientific faithfulness.
+
+</td></tr>
+<tr><td>
+
+**[causal-concept-swap-eval](https://github.com/wassname/causal-concept-swap-eval)**
+
+</td><td align="right">1</td><td align="right">0</td><td>2026-12-12</td><td><a href="https://github.com/wassname/causal-concept-swap-eval/commit/02e8d8bc6aef4fd0e37b293117ca854534eb8174">2027-01-01</a></td></tr>
+<tr><td colspan="5">
+
+Does swapping a hidden concept (spider to ant) flip the model's answer (eight to six)? Compares Jacobian-lens variants on 160 held-out pairs in eight domains, with control edits. Qwen3-4B only.
 
 </td></tr>
 </table>
